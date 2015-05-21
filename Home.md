@@ -11,6 +11,14 @@ Install the following tools:
   language interpreter. Download and run the installer for Ruby 2.2.2.
   * When installing Ruby, select the "Add Ruby executables to your PATH" and "Associate .rb and .rbw files with this Ruby installation" options.
    ![](https://github.com/hube/ga-ror-workshop-setup/blob/master/ruby-install.png)
+3. [Ruby DevKit](http://rubyinstaller.org/downloads/) - (Same page as the
+  RubyInstaller) Scroll down the page to find the Development Kit and install
+  the version for Ruby 2.0 and above (32-bit version).
+  * Install the DevKit to the root directory (e.g. `C:\RubyDevKit`)
+  * Open the command line, `cd` to the install directory and run two commands:
+    `ruby dk.rb init` and `ruby dk.rb install`
+  * See detailed installation instructions
+    [here](https://github.com/oneclick/rubyinstaller/wiki/Development-Kit)
 3. [Console](http://sourceforge.net/projects/console/) - A significant 
   improvement over Windows' command line (`cmd.exe`).
   * To install, simply unzip the package and place the `Console2` folder in your root directory (`C:`). Place a shortcut to `Console.exe` on the Desktop for convenience.
