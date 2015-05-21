@@ -11,6 +11,7 @@ Install the following tools:
   language interpreter. Download and run the installer for Ruby 2.2.2.
 3. [Console](http://sourceforge.net/projects/console/) - A significant 
   improvement over Windows' command line (`cmd.exe`).
+  * To install, simply unzip the package and place the `Console2` folder in your root directory (`C:`). Place a shortcut to `Console.exe` on the Desktop for convenience.
 4. (BONUS) If you're feeling adventurous, open up Console and install Ruby on 
   Rails: run `gem install rails` from the command line.
 
