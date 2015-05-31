@@ -1,0 +1,19 @@
+# Windows
+
+| Command | Meaning |
+|---------|---------|
+| `dir` | List contents of current **DIR**ectory |
+| `cd` | **C**hange **D**irectory |
+| `.` | Shorthand for current directory (to be used as part of a command) |
+| `..` | Shorthand for parent directory (to be used as part of a command) |
+| `\` | Root directory (typically `C:\`, to be used as part of a command) |
+
+# Mac OS X
+
+| Command | Meaning |
+|---------|---------|
+| `ls` | **L**i**S**t contents of current directory |
+| `cd` | **C**hange **D**irectory |
+| `.` | Shorthand for current directory (to be used as part of a command) |
+| `..` | Shorthand for parent directory (to be used as part of a command) |
+| `\` | Root directory (typically `C:\`, to be used as part of a command) |
