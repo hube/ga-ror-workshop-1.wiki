@@ -1,4 +1,4 @@
-The `rails` command allows you to generate a new Ruby on Rails webapp.
+The `rails new` command allows you to generate a new Ruby on Rails webapp.
 
 1. Open the command line
 2. Run `rails new blog`
