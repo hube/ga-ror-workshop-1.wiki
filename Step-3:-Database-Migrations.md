@@ -2,6 +2,6 @@ The `rake` command provides different options for managing the state of the data
 
 1. Run database migrations with `rake db:migrate`
 
-How did the migrations generated in Step 2 change the database?
+How did the migrations generated in Step 2 change the database? To view the current structure of your database, you can take a look at `db/schema.rb`. This file describes the tables and the columns within each table in your database.
 
 Continue to [[Step 4: Starting the Rails Server|Step 4: Starting the Rails Server]]
