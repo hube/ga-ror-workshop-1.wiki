@@ -6,6 +6,6 @@ The `config/routes.rb` describes the URLs (routes) that your Rails app responds 
 
 What is your homepage now?
 
-You can view all the routes in your Rails app using `rake routes` or by visiting http://localhost:3000/rails/info/routes. For more details on how routing in Rails works, check out the [Rails Guide](http://guides.rubyonrails.org/routing.html).
+You can view all the routes in your Rails app using `rake routes` or by visiting [http://localhost:3000/rails/info/routes](http://localhost:3000/rails/info/routes). For more details on how routing in Rails works, check out the [Rails Guide](http://guides.rubyonrails.org/routing.html).
 
 Continue to [[Step 6:|Step 6:]]
