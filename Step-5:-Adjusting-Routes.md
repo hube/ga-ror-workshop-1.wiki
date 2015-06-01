@@ -1,0 +1,9 @@
+The `config/routes.rb` describes the URLs (routes) that your Rails app responds to. We'd like to customize the home page to show all our posts.
+
+1. Open `config/routes.rb`
+2. Add `root to: 'posts#index'` before the last `end` in the file
+3. Now visit http://localhost:3000 again
+
+You can view all the routes in your Rails app using `rake routes` or by visiting http://localhost:3000/rails/info/routes. For more details on how routing in Rails works, check out the [Rails Guide](http://guides.rubyonrails.org/routing.html).
+
+Continue to [[Step 6:|Step 6:]]
