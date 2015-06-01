@@ -10,4 +10,4 @@ You can view all the routes in your Rails app using `rake routes` or by visiting
 
 For more details on how routing in Rails works, check out the [Rails Guide](http://guides.rubyonrails.org/routing.html).
 
-Continue to [[Step 6:|Step 6:]]
+Continue to [[Step 6: Customizing the Frontend|Step 6: Customizing the Frontend]]
