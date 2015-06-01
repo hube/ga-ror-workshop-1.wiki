@@ -7,6 +7,6 @@ Foundation provides a Rubygem that we can install in our Rails app. Rubygems are
 3. Run `rails generate foundation:install`. This command installs additional files that Foundation requires.
 4. Restart your Rails server and visit your app pages again. Has anything changed?
 
-Now that Foundation is installed, let's take advantage of it.
+Now that Foundation is installed, let's take advantage of it!
 
 Continue to [[Step 8: Using Foundation|Step 8: Using Foundation]]
