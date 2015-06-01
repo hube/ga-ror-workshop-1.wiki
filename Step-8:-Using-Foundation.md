@@ -1,0 +1,1 @@
+The [Foundation documentation](http://foundation.zurb.com/docs/) describes all of the features that Foundation provides. There are many different elements that we could include to customize our page. Let's start by providing a basic layout to the whole Rails app.
