@@ -3,7 +3,7 @@ Our Rails app is functional, but it doesn't look very good. Fortunately there ar
 Foundation provides a Rubygem that we can install in our Rails app. Rubygems are a packages of code that provide additional features to your app.
 
 1. Add the line `gem 'foundation-rails'` to the bottom of your `Gemfile`.
-2. Run `bundle`. Review the output. Did the `foundation-rails` gem get installed?
+2. Run `bundle` and review the output. Did the `foundation-rails` gem get installed?
 3. Run `rails generate foundation:install`. This command installs additional files that Foundation requires.
 4. Restart your Rails server and visit your app pages again. Has anything changed?
 
