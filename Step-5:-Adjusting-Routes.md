@@ -12,7 +12,8 @@ For more details on how routing in Rails works, check out the [Rails Guide](http
 
 Continue to [[Step 6: Trying It Out|Step 6: Trying It Out]]
 
-Note: if you see an error on Windows, change this line in `app/views/layouts/application.html.erb`:
+##Errors on Windows
+If you see the `ExecJS::ProgramError` error on Windows, change this line in `app/views/layouts/application.html.erb`:
 ```erb
 <%= javascript_include_tag "application", 'data-turbolinks-track' => true %>
 ```
